@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.4.5"
+  version: "1.4.6"
 
 package:
   name: pytest-print
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pytest-print/pytest_print-${{ version }}.tar.gz
-  sha256: 333446b8d250e06cecc06bd8bbb42db93933fcc15408019a1dc21922a0558084
+  sha256: fe12b5f6dbf9e8d8f8f6318be584a1885a51bcfe0133ec66474abba702dfda27
 
 build:
   number: 0
